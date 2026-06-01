@@ -1,0 +1,48 @@
+body {
+    background-color: rgb(2, 77, 102);
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+nav {
+    background-color: white;
+    width: fit-content;
+  
+    padding: 15px;
+}
+
+ul {
+    list-style: none;
+    padding: 0;
+}
+
+li {
+    margin: 10px;
+}
+
+a {
+    text-decoration: none;
+    font-size: 18px;
+}
+
+.flamengo {
+    color: red;
+}
+
+.palmeiras {
+    color: green;
+}
+
+.corinthians {
+    color: black;
+}
+
+.saopaulo {
+    color: darkred;
+}
+
+.santos {
+    color: blue;
+}
